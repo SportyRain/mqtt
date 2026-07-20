@@ -1,0 +1,7 @@
+ai_env/
+recordings/
+*.onnx
+*.pth
+*.onnx.data
+__pycache__/
+.DS_Store
